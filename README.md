@@ -42,7 +42,7 @@ A full-stack E-Commerce web application built using the **MERN Stack**. The appl
 
 ---
 
-# Tech Stack
+## Tech Stack
 
 ## Frontend
 
@@ -108,7 +108,8 @@ E-Commerce/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/ecommerce.git
+git clone https://github.com/Adityacodes07/coderwing.git
+cd coderwing
 ```
 
 ---
@@ -142,6 +143,8 @@ npm run dev
 ---
 
 ## Frontend Setup
+
+In a second terminal, from the repository root:
 
 ```bash
 cd client
